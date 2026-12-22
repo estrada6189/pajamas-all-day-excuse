@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "My jeans button popped onto the bathroom tile at 7:40 a.m., so I promoted these SpongeBob pajamas to pants."
+LINE = "My jeans button popped onto the bathroom tile at 7:40 a.m., so I promoted these SpongeBob pajamas to pants — by the 5:15 grocery run, the cashier asked if I was between outfits or between jobs."
 
 
 def main() -> None:
